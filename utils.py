@@ -6,7 +6,7 @@ import plotly.graph_objects as go
 DEMO_EMAIL = "demo@invensense.ai"
 DEMO_PASSWORD = "demo123"
 
-st.set_page_config(page_title="InvenSense AI", page_icon="💄", layout="wide")
+st.set_page_config(page_title="InvenSense AI", page_icon="👗", layout="wide")
 
 VELVET = "#5A1236"
 MERLOT = "#7A1E48"
